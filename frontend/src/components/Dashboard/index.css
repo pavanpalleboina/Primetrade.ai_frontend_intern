@@ -1,0 +1,64 @@
+.btn-task-container{
+  display: flex;
+  align-items: center;
+  justify-content:space-between;
+  min-width: 100%;
+  padding: 10px;
+}
+
+.buttons-container{
+display: flex;
+align-items: center;
+justify-content: center;
+
+}
+.task-heading{
+  font-family: 'Roboto';
+  font-weight: bold;
+  font-size: 25px;
+  color: #000000;
+
+}
+
+.tasks-container{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 80%;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 4px 4px 4px 4px grey;
+  margin: 10px;
+  padding-left: 20px;
+}
+
+.button {
+  font-family: 'Roboto';
+  font-weight: bold;
+  font-size: 14px;
+  color: #ffffff;
+  height: 20px;
+  width: 20%;
+  margin-top: 20px;
+  margin-bottom: 2px;
+  background-color: #0b69ff;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  margin-right: 20px;
+}
+
+.title{
+  font-family: 'Roboto';
+  font-size:20px;
+  font-weight: bold;
+  color:#000000;
+}
+
+.field{
+  font-family: 'Roboto';
+  font-size:15px;
+  font-weight:300;
+  color:#000000;
+
+}
